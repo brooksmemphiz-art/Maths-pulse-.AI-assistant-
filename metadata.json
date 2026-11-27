@@ -1,0 +1,6 @@
+{
+  "name": "MathPulse",
+  "description": "Offline all-subject mathematics study companion with interactive quizzes, progress tracking, step-by-step voice-assisted guides, scientific calculator, formula library, and AI tutor with camera problem solving and custom study plans.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

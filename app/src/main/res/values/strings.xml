@@ -1,0 +1,13 @@
+<resources>
+    <string name="app_name">MathPulse</string>
+    <string name="tagline">Offline All-Subject Math Studio</string>
+    <string name="nav_learn">Learn</string>
+    <string name="nav_practice">Practice</string>
+    <string name="nav_calculator">Calc</string>
+    <string name="nav_formulas">Formulas</string>
+    <string name="nav_ai_tutor">AI Tutor</string>
+    <string name="camera_permission_rationale">Camera access lets MathPulse scan printed or handwritten questions across all subjects for step-by-step solutions.</string>
+    <string name="voice_explain">Listen to Explanation</string>
+    <string name="voice_stop">Stop Voice</string>
+    <string name="empty_history">No solved problems yet. Ask the AI Tutor or scan a question to get started.</string>
+</resources>
